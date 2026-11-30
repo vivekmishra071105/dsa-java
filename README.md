@@ -15,7 +15,7 @@ dsa-java/
 ## Problems solved
 
 ### Arrays
-_Problems will be added here as I solve them._
+- [Linear Search](arrays/LinearSearch.java)
 
 ## About
 Built by [Vivek Mishra](https://www.linkedin.com/in/vivekmishra-dev), B.Tech CSE student learning Java, DSA and the MERN stack.
