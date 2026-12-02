@@ -16,6 +16,7 @@ dsa-java/
 
 ### Arrays
 - [Linear Search](arrays/LinearSearch.java)
+- [Largest Element in an Array](arrays/LargestElement.java)
 
 ## About
 Built by [Vivek Mishra](https://www.linkedin.com/in/vivekmishra-dev), B.Tech CSE student learning Java, DSA and the MERN stack.
